@@ -1,6 +1,6 @@
 {
   "name": "dsh-heat-panel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "dsh-go 原生面板插件：GitHub / Hugging Face / npm 开源项目热度榜",
   "type": "module",
   "main": "lib/index.js",
@@ -67,5 +67,13 @@
   },
   "publishConfig": {
     "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangtianyi00001-pixel/dsh-heat-panel.git"
+  },
+  "homepage": "https://github.com/wangtianyi00001-pixel/dsh-heat-panel#readme",
+  "bugs": {
+    "url": "https://github.com/wangtianyi00001-pixel/dsh-heat-panel/issues"
   }
 }
