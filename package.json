@@ -1,0 +1,71 @@
+{
+  "name": "dsh-heat-panel",
+  "version": "0.1.0",
+  "description": "dsh-go 原生面板插件：GitHub / Hugging Face / npm 开源项目热度榜",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib/",
+    "cordis.patch.yml",
+    "config.default.json",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-go",
+    "github",
+    "huggingface",
+    "npm",
+    "trending"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "开源热度榜",
+      "en": "OSS Heat"
+    },
+    "icon": "chart",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "heat-strip",
+          "icon": "chart",
+          "text": "开源热度榜",
+          "panel": "heat"
+        }
+      ],
+      "panels": [
+        {
+          "id": "heat",
+          "title": {
+            "zh": "开源热度榜",
+            "en": "OSS Heat"
+          },
+          "icon": "chart",
+          "placement": [
+            "session.tab",
+            "features",
+            "chat.panel"
+          ],
+          "presentation": "sheet"
+        }
+      ]
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

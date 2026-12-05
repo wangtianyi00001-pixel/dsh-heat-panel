@@ -1,0 +1,32 @@
+{
+  "refreshMinutes": 30,
+  "topN": 8,
+  "githubQuery": "stars:>1000",
+  "hfFilter": "",
+  "npmWatchlist": [
+    "react",
+    "vue",
+    "typescript",
+    "vite",
+    "next",
+    "express",
+    "lodash",
+    "axios",
+    "esbuild",
+    "zod",
+    "chalk",
+    "dayjs",
+    "zustand",
+    "tailwindcss",
+    "three",
+    "socket.io",
+    "prettier",
+    "eslint",
+    "webpack",
+    "pnpm",
+    "commander",
+    "debug"
+  ],
+  "downloadDir": "",
+  "maxDownloadMB": 200
+}
